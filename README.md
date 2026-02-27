@@ -1,37 +1,30 @@
-# Automatización Web - SauceDemo
+# Automatización Web SauceDemo
 
-## Descripción
-Proyecto de automatización web utilizando Karate Framework y Maven.
-Se automatizan escenarios de Login y Compra en la web SauceDemo.
+Proyecto de automatización web usando:
 
-## Tecnologías
 - Java 17
+- Selenium
+- Cucumber
+- JUnit
 - Maven
-- Karate Framework
-- ChromeDriver
 
-## Casos Automatizados
+## ¿Qué hace?
 
-### Login
-- Login exitoso (@happy)
-- Login inválido (@unhappy)
+Automatiza los siguientes flujos:
 
-### Compra
-- Compra exitosa (@happy)
-- Checkout sin datos obligatorios (@unhappy)
+- Login exitoso
+- Login fallido
+- Compra de productos
+- Validaciones negativas
 
-## Configuración
-Las credenciales se almacenan en:
-src/test/resources/config/credentials.json
+## Cómo ejecutar
 
-## Ejecución
-
-Ejecutar desde la raíz del proyecto:
+Ejecutar desde terminal:
 
 mvn clean test
 
-## Reportes
+## Reporte
 
-Los reportes se generan automáticamente en:
+Se genera en:
 
-target/karate-reports/karate-summary.html
+target/cucumber-report.html
